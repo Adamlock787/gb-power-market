@@ -7,14 +7,15 @@ HOW TO RUN
 3. One day:      python fetch_prices.py 2026-12-21
 4. A range:      python fetch_prices.py 2026-12-01 2026-12-21
 
-Output: a CSV in the data folder
+Output: a CSV in data/prices/ (replaces whatever was there)
 """
-import os
 import sys
 from datetime import date, timedelta
 
 import pandas as pd
 import requests
+
+from storage import save_data
 
 URL = "https://data.elexon.co.uk/bmrs/api/v1/balancing/pricing/market-index"
 
@@ -47,7 +48,6 @@ if __name__ == "__main__":
 
     df = fetch_prices(start, end)
 
-    os.makedirs("data", exist_ok=True)
-    df.to_csv(f"data/prices_{start}_to_{end}.csv", index=False)
+    save_data(df, "prices", f"prices_{start}_to_{end}.csv")
 
     print(df.groupby("settlementDate")["price"].agg(["mean", "min", "max"]).round(2))
