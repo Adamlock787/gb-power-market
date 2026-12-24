@@ -38,5 +38,13 @@ Less efficient plants burn more gas and emit more carbon for each MWh, so they s
 | Day-ahead | Power traded today for delivery tomorrow | "The day-ahead auction priced in low wind." |
 | Imbalance price | Price paid for being short or long against your position | "Being short into a spike is expensive." |
 | Settlement period | One half-hour of the trading day | "The high was in settlement period 35." |
+| Carbon allowance (UK ETS) | A tradable permit to emit one tonne of CO2 | "Allowances added to the CCGT's marginal cost." |
+| Cap and trade | Government limits total permits and the market sets their price | "Under cap and trade, the quantity is fixed and the price moves." |
+| Carbon Price Support (CPS) | A fixed UK tax on fossil fuel burned for power, worth £18 per tonne of CO2 | "CPS comes on top of the allowance price." |
+| Carbon pass-through | Carbon costs showing up in the power price | "Carbon passes through into the power price when gas is at the margin." |
+| Forward | A price agreed now for delivery later | "January gas is a forward, not the day-ahead price." |
+| Therm | A unit of gas energy, equal to 0.029307 MWh | "Gas was 172p a therm day-ahead." |
+| CCGT | Combined cycle gas turbine: exhaust heat drives a second turbine | "The CCGT was probably marginal." |
+| OCGT | Open cycle gas turbine: one turbine, exhaust heat wasted | "An OCGT is a typical peaker." |
 
 **A note on our data:** the chart uses the Market Index Price, a short-term traded price. It is not the day-ahead clearing price.
