@@ -31,6 +31,8 @@
 | 2 | 11 to 15 Jan | Wind, solar and residual demand | `fetch_wind.py`; residual demand vs price | Exam 2 |
 | 3 | 18 to 22 Jan | The gas market: NBP, TTF, LNG, Norway, storage, carbon | First weekly gas note | **Module 1 exam (spoken):** explain any day's high and low in 60 seconds |
 
+**Direction check (Fri 22 Jan):** after the Module 1 exam, decide in one go: carry on with power, or move to gas or crude for Modules 2 to 4. No re-deciding before or after this date.
+
 ### Module 2: How the market runs
 | Week | Dates | Topic | Build | Exam |
 |---|---|---|---|---|
