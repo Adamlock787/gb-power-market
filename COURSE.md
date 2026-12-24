@@ -60,4 +60,4 @@ Also running through the course: one conversation with someone in energy by 29 J
 
 | Exam | Date | Score | Pass? |
 |---|---|---|---|
-| Exam 0 (baseline) | 24 Dec | | |
+| Exam 0 (baseline) | 24 Dec | 2.5/5| |
